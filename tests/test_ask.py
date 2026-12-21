@@ -16,7 +16,7 @@ import ai_usage
 from test_ai_usage import FAKE, HERE, Base, gone, make_stub
 
 SCRIPT = os.path.join(HERE, "ai_usage.py")
-REPLY = os.path.join(HERE, "fixtures_reply.py")
+REPLY = os.path.join(HERE, "tests", "fixtures", "fixtures_reply.py")
 PROMPT = "[y/N] "
 METER = {"name": "m", "used": 1, "limit": 4, "unit": "tokens", "resets_at": None}
 EXPIRING = (

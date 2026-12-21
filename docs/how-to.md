@@ -226,7 +226,7 @@ ai-usage --format json claude:main | jq -e '.results[0].ok'
    from ai_usage import ChildTimeout, run_child
    ```
 
-The contract a provider must meet is in the [reference](reference.md#provider-contract). Add tests beside the others in `test_providers.py`.
+The contract a provider must meet is in the [reference](reference.md#provider-contract). Add tests beside the others in `tests/test_providers.py`.
 
 ## Run the tests
 
@@ -238,8 +238,8 @@ make test PYTHON=/opt/homebrew/bin/python3.11
 Tests that call real services are skipped unless you set `AI_USAGE_LIVE=1`:
 
 ```
-AI_USAGE_LIVE=1 python3 -m unittest test_providers.Claude.test_live_claude_accounts
-AI_USAGE_LIVE=1 python3 -m unittest test_providers.Litellm.test_live_litellm_key
+AI_USAGE_LIVE=1 PYTHONPATH=. python3 -m unittest discover -s tests -k test_live_claude_accounts
+AI_USAGE_LIVE=1 PYTHONPATH=. python3 -m unittest discover -s tests -k test_live_litellm_key
 ```
 
 `AI_USAGE_SLOW=1 make test` also runs the test that waits out the default 20 second timeout on a hung provider.

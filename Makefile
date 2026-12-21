@@ -1,7 +1,7 @@
 PYTHON ?= python3
 
 test:
-	$(PYTHON) -m unittest discover -s $(CURDIR) -p 'test_*.py'
+	PYTHONPATH=$(CURDIR) $(PYTHON) -m unittest discover -s tests
 
 install:
 	$(PYTHON) install.py

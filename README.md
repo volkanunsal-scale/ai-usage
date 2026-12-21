@@ -21,7 +21,7 @@ ai-usage
 claude:main
   extra usage  █░░░░░░░░░░░░░░░░░░░   5% left  $3,780.72 of $4,000.00
 
-claude:work
+claude:secondary
   5-hour       ███████████████░░░░░  74% left  26% used                resets in 3h 12m
 
 litellm:default

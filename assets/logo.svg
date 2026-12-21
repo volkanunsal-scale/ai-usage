@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="140" viewBox="0 0 580 140" role="img" aria-labelledby="title desc">
+  <title id="title">ai-usage</title>
+  <desc id="desc">Three usage bars in green, yellow and red beside the name ai-usage</desc>
+  <rect x="2" y="2" width="576" height="136" rx="22" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <g transform="translate(36 32)">
+    <rect x="0" y="0" width="120" height="14" rx="7" fill="#21262d"/>
+    <rect x="0" y="0" width="96" height="14" rx="7" fill="#3fb950"/>
+    <rect x="0" y="26" width="120" height="14" rx="7" fill="#21262d"/>
+    <rect x="0" y="26" width="62" height="14" rx="7" fill="#d29922"/>
+    <rect x="0" y="52" width="120" height="14" rx="7" fill="#21262d"/>
+    <rect x="0" y="52" width="24" height="14" rx="7" fill="#f85149"/>
+  </g>
+  <text x="188" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="52" font-weight="700" fill="#f0f6fc">ai-usage</text>
+  <text x="190" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#8b949e">how much of each AI account is left</text>
+</svg>

@@ -1,0 +1,87 @@
+{
+  "five_hour": null,
+  "seven_day": null,
+  "seven_day_oauth_apps": null,
+  "seven_day_opus": null,
+  "seven_day_sonnet": null,
+  "seven_day_cowork": null,
+  "seven_day_omelette": null,
+  "tangelo": null,
+  "iguana_necktie": null,
+  "omelette_promotional": null,
+  "nimbus_quill": null,
+  "cinder_cove": null,
+  "copper_kite": null,
+  "brass_thimble": null,
+  "harbor_lantern": null,
+  "maple_sundial": null,
+  "wattle_ember": null,
+  "promo_credits": null,
+  "amber_ladder": null,
+  "granite_teacup": null,
+  "amber_cistern": null,
+  "amber_cistern_offer": null,
+  "juniper_tide": null,
+  "cedar_ember": null,
+  "starry_waterfall": null,
+  "amber_gauge": null,
+  "pace": null,
+  "indicator": null,
+  "message_limit": null,
+  "usage_scopes": null,
+  "extra_usage": {
+    "is_enabled": true,
+    "monthly_limit": 400000,
+    "used_credits": 377601.0,
+    "utilization": 94.40025,
+    "decimal_places": 2,
+    "disabled_reason": null,
+    "user_disabled": false,
+    "spend_limit_reached": false,
+    "credits_ever_enabled": true,
+    "daily": null,
+    "weekly": null
+  },
+  "limits": [],
+  "meter": {
+    "show_from": 70.0,
+    "warning": 75.0,
+    "critical": 90.0
+  },
+  "spend": {
+    "used": {
+      "amount_minor": 377601,
+      "exponent": 2
+    },
+    "limit": {
+      "amount_minor": 400000,
+      "exponent": 2
+    },
+    "percent": 94,
+    "enabled": true,
+    "disabled_reason": null,
+    "cap": {
+      "money": null,
+      "credits": {
+        "amount_minor": 400000,
+        "exponent": 2
+      }
+    },
+    "balance": null,
+    "auto_reload": null,
+    "can_purchase_credits": false,
+    "can_toggle": false,
+    "spent": {
+      "money": null,
+      "credits": {
+        "amount_minor": 377601,
+        "exponent": 2
+      }
+    },
+    "newest_in_app_pack": null
+  },
+  "member_dashboard_available": true,
+  "usage_credits_settings_path": null,
+  "seven_day_breakdown": null,
+  "weekly_scoped_shares": null
+}
